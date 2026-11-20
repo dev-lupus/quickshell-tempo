@@ -1,1 +1,1 @@
-# quickshell-temmpo
+# quickshell-tempo
