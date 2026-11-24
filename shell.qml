@@ -6,7 +6,7 @@ import qs.widgets
 
 Scope {
 	Variants {
-		model: Quickshell.screens
+		model: Hyprland.monitors.values
 
 		PanelWindow {
 			id: bar
@@ -44,6 +44,8 @@ Scope {
 			implicitHeight: imgScreenHeight * 0.025
 
 
+
+			// Actual Bar setup
 			Rectangle {
 				anchors.fill: parent
 				color: Theme.q.background
@@ -51,6 +53,13 @@ Scope {
 			Clock {
 				barHeight: bar.height
 				anchors.centerIn: parent
+			}
+			Workspaces {
+				monitorData: modelData	
+				anchors {
+					left: parent.left
+					verticalCenter: parent.verticalCenter
+				}
 			}
 		}
 	}
