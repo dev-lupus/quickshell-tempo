@@ -56,6 +56,7 @@ Scope {
 			}
 			Workspaces {
 				monitorData: modelData	
+				barHeight: bar.height
 				anchors {
 					left: parent.left
 					verticalCenter: parent.verticalCenter

@@ -8,12 +8,19 @@ import QtQuick
 
 Singleton {
 
-	property var q: QtObject {
+	readonly property var q: QtObject {
+		property var highclr: "#" + "FF5722"
+		property var lowclr: "#" + "76ABAE"
 
+		//property var highclrAlt:
+		//property var lowclrAlt:
 
-		readonly property var background: "#" + "131B2B"
-		readonly property var txtclr: "#" + "EFE8DD"
-		readonly property string fFont: "JetBrains Mono NL"
+		//property var highclrMute:
+		property var lowclrMute: "#" + "2F4A63"
+
+		property var background: "#" + "131B2B"
+		property var txtclr: "#" + "EFE8DD"
+		property string fFont: "JetBrains Mono NL"
 
 	}
 
