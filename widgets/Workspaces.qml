@@ -21,6 +21,8 @@ Row {
 		Text { 
 			text: "󰮯"
 
+			anchors.verticalCenter: parent.verticalCenter
+
 			color: 
 				modelData.id == Hyprland.focusedWorkspace.id ?
 				Theme.q.highclr : ( (modelData.toplevels.values.length > 0) ? Theme.q.lowclr : Theme.q.lowclrMute ) 
@@ -29,5 +31,11 @@ Row {
 				family: Theme.q.fFont
 			}
 		}
+	}
+	Hourglass{
+		anchors.verticalCenter: parent.verticalCenter
+
+		height: 20
+		width: 20
 	}
 }

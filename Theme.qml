@@ -18,9 +18,14 @@ Singleton {
 		//property var highclrMute:
 		property var lowclrMute: "#" + "2F4A63"
 
+		property var good: "green"
+		property var normal: "yellow"
+		property var bad: "orange"
+		property var critical: "red"
+
 		property var background: "#" + "131B2B"
 		property var txtclr: "#" + "EFE8DD"
-		property string fFont: "JetBrains Mono NL"
+		property string fFont: "JetBrainsMono Nerd Font Propo"
 
 	}
 

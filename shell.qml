@@ -62,6 +62,19 @@ Scope {
 					verticalCenter: parent.verticalCenter
 				}
 			}
+			Row{
+				anchors {
+					right: parent.right
+					verticalCenter: parent.verticalCenter
+				}
+				spacing: 7.5
+				rightPadding: 10
+
+				Battery {
+					barHeight: bar.height
+					anchors.verticalCenter: parent.verticalCenter
+				}
+			}
 		}
 	}
 }
