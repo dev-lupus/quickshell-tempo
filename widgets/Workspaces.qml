@@ -1,5 +1,6 @@
 import Quickshell
 import Quickshell.Hyprland
+import Quickshell.Services.UPower
 import QtQuick
 
 import qs
@@ -31,11 +32,5 @@ Row {
 				family: Theme.q.fFont
 			}
 		}
-	}
-	Hourglass{
-		anchors.verticalCenter: parent.verticalCenter
-
-		height: 20
-		width: 20
 	}
 }
