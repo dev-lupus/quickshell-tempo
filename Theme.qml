@@ -13,7 +13,7 @@ Singleton {
 		property var lowclr: "#" + "76ABAE"
 
 		//property var highclrAlt:
-		//property var lowclrAlt:
+		property var lowclrAlt: "#" + "CFEAE0"
 
 		//property var highclrMute:
 		property var lowclrMute: "#" + "2F4A63"

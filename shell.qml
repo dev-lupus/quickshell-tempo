@@ -5,6 +5,9 @@ import QtQuick
 import qs.widgets
 
 Scope {
+	// an example to test different values without a test object
+	Component.onCompleted: console.log("Quickshell")
+
 	Variants {
 		model: Hyprland.monitors.values
 
