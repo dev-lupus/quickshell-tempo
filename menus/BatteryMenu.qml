@@ -26,9 +26,9 @@ PopupWindow {
 
 	visible: iconClicked
 
-	Item{
-		focus: true
-		Keys.onPressed: (event)=> { if (event.key == Qt.Key_Escape) dismissPopup(); }
+	Shortcut {
+		sequence: "Esc"
+		onActivated: dismissPopup()
 	}
 	HyprlandFocusGrab{
 		id: grab

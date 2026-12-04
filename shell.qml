@@ -70,9 +70,14 @@ Scope {
 					right: parent.right
 					verticalCenter: parent.verticalCenter
 				}
-				spacing: 7.5
+				spacing: 10
 				rightPadding: 10
 
+
+				Wifi {
+					barHeight: bar.height
+					anchors.verticalCenter: parent.verticalCenter
+				}
 				Battery {
 					barHeight: bar.height
 					anchors.verticalCenter: parent.verticalCenter
